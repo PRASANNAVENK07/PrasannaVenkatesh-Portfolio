@@ -1,0 +1,6 @@
+{
+  "name": "Prasanna Venkatesh V Portfolio",
+  "description": "An interactive, high-end portfolio for Prasanna Venkatesh V, featuring state-of-the-art AI playgrounds, project simulators, academic achievements, and customized AI study planning powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
